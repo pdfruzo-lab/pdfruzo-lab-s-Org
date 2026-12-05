@@ -1,0 +1,6 @@
+{
+  "name": "PDF Ruzo",
+  "description": "Your All-in-One PDF Solution — private, fast PDF processing, conversion, organization, and security tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
